@@ -42,14 +42,6 @@ Currently working on personal projects and experimenting with new technologies.
 
 </div>
 
-## Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MisterSane4ek&theme=github-dark&hide_border=true&area=true" width="100%" />
-
-</div>
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=100&section=footer" width="100%" />
