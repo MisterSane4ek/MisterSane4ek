@@ -29,9 +29,8 @@ Currently working on personal projects and experimenting with new technologies.
 
 | Project | Description | Status |
 | :--- | :--- | :--- |
-| **Dynamic Island Personal** | Extended Dynamic Island for Windows 11, based on the original Windhawk mod by Himanshu. | In development |
-| **Roblox Studio Plugin** | Custom development tools for Roblox Studio. | In development |
-
+| **[Dynamic Island Personal](https://github.com/MisterSane4ek/Dynamic-Island-Personal)** | Extended Dynamic Island for Windows 11, based on the original Windhawk mod by Himanshu. | In development |
+| **[ForgeTools](https://github.com/MisterSane4ek/ForgeTools)** | Free Roblox Studio toolkit featuring a visual UI editor, project inspector, Aegis Anti-Cheat and developer utilities. [Website](https://ft.mivvinet.xyz/) | Released · v1.1.0 |
 ## GitHub Statistics
 
 <div align="center">
