@@ -38,7 +38,7 @@ Currently working on personal projects and experimenting with new technologies.
 
 <img src="https://github-readme-stats.vercel.app/api?username=MisterSane4ek&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" width="49%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MisterSane4ek&layout=compact&theme=github_dark&hide_border=true&cache_seconds=3600&v=2" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MisterSane4ek&layout=compact&theme=github_dark&hide_border=true&exclude_repo=MisterSane4ek.github.io&v=3" width="49%" />
 
 </div>
 
