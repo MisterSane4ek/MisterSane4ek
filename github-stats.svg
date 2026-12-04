@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="178" viewBox="0 0 495 178" role="img" aria-label="GitHub Statistics">
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="236" viewBox="0 0 495 236" role="img" aria-label="GitHub Statistics">
 <rect x="0.5" y="0.5" width="99%" height="99%" rx="12" fill="#0d1117" stroke="#30363d"/>
 <style>text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}</style>
 <text x="24" y="34" fill="#e6edf3" font-size="17" font-weight="650">GitHub Statistics</text>
 <line x1="24" y1="48" x2="471" y2="48" stroke="#30363d"/>
-<text x="24" y="83" fill="#8b949e" font-size="10" font-weight="650" letter-spacing="0.7">PUBLIC REPOS</text>
-<text x="24" y="119" fill="#58a6ff" font-size="29" font-weight="700">5</text>
-<text x="140" y="83" fill="#8b949e" font-size="10" font-weight="650" letter-spacing="0.7">TOTAL STARS</text>
-<text x="140" y="119" fill="#58a6ff" font-size="29" font-weight="700">0</text>
-<text x="256" y="83" fill="#8b949e" font-size="10" font-weight="650" letter-spacing="0.7">TOTAL FORKS</text>
-<text x="256" y="119" fill="#58a6ff" font-size="29" font-weight="700">0</text>
-<text x="372" y="83" fill="#8b949e" font-size="10" font-weight="650" letter-spacing="0.7">FOLLOWERS</text>
-<text x="372" y="119" fill="#58a6ff" font-size="29" font-weight="700">0</text>
-<text x="24" y="155" fill="#6e7681" font-size="10">Public repositories · refreshed daily by GitHub Actions</text>
+<text x="24" y="104" fill="#8b949e" font-size="10" font-weight="650" letter-spacing="0.7">PUBLIC REPOS</text>
+<text x="24" y="145" fill="#58a6ff" font-size="29" font-weight="700">6</text>
+<text x="140" y="104" fill="#8b949e" font-size="10" font-weight="650" letter-spacing="0.7">TOTAL STARS</text>
+<text x="140" y="145" fill="#58a6ff" font-size="29" font-weight="700">1</text>
+<text x="256" y="104" fill="#8b949e" font-size="10" font-weight="650" letter-spacing="0.7">TOTAL FORKS</text>
+<text x="256" y="145" fill="#58a6ff" font-size="29" font-weight="700">0</text>
+<text x="372" y="104" fill="#8b949e" font-size="10" font-weight="650" letter-spacing="0.7">FOLLOWERS</text>
+<text x="372" y="145" fill="#58a6ff" font-size="29" font-weight="700">0</text>
+<text x="24" y="215" fill="#6e7681" font-size="10">Public repositories · refreshed daily by GitHub Actions</text>
 </svg>
