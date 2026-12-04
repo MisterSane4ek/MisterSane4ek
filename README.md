@@ -37,11 +37,13 @@ Currently working on personal projects and experimenting with technologies acros
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MisterSane4ek&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&v=2" width="49%" alt="GitHub statistics" />
+<img src="./github-stats.svg" width="49%" alt="GitHub statistics" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MisterSane4ek&layout=compact&theme=github_dark&hide_border=true&exclude_repo=MisterSane4ek.github.io&v=4" width="49%" alt="Most used languages" />
+<img src="./top-languages.svg" width="49%" alt="Most used languages" />
 
 </div>
+
+<sub>Statistics are generated locally with GitHub Actions and refreshed daily. No third-party image service is required.</sub>
 
 <div align="center">
 
