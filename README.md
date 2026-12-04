@@ -2,7 +2,7 @@
 
 # MisterSane4ek
 
-**Windows Customization · Software Development · Roblox Tools**
+**Software Development · Windows Customization · Infrastructure · Roblox Tools**
 
 Building things I actually want to use.
 
@@ -12,15 +12,15 @@ Building things I actually want to use.
 
 ## About me
 
-I'm interested in Windows customization, software development and creating useful tools for everyday use — from Roblox Studio utilities to cross-platform software.
+I'm interested in software development and practical tools: Windows customization, Roblox Studio utilities, cross-platform applications and self-hosted infrastructure monitoring.
 
-Currently working on personal projects and experimenting with new technologies.
+Currently working on personal projects and experimenting with technologies across desktop, web and Linux environments.
 
 ## Technologies & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,python,c,cs,js,ts,rust,go,lua,html,css,git,github,vscode,windows&theme=dark&perline=8" />
+<img src="https://skillicons.dev/icons?i=cpp,python,c,cs,js,ts,rust,go,lua,bash,html,css,linux,git,github,vscode,windows&theme=dark&perline=9" />
 
 </div>
 
@@ -30,6 +30,7 @@ Currently working on personal projects and experimenting with new technologies.
 | :--- | :--- | :--- |
 | **[Dynamic Island Personal](https://github.com/MisterSane4ek/Dynamic-Island-Personal)** | Extended Dynamic Island for Windows 11, based on the original Windhawk mod by Himanshu. | In development |
 | **[ForgeTools](https://github.com/MisterSane4ek/ForgeTools)** | Free Roblox Studio toolkit featuring a visual UI editor, project inspector, Aegis Anti-Cheat and developer utilities. [Website](https://ft.mivvinet.xyz/) | Released · v1.1.0 |
+| **[HostVector](https://github.com/MisterSane4ek/HostVector)** | Self-hosted, read-only Linux server monitoring with a Python core, SSH-based agents, a C# / Avalonia Windows client and a responsive web dashboard. | Public beta · Desktop v1.0.0-beta.2 / Core beta.1 |
 | **[FivePercent](https://github.com/MisterSane4ek/FivePercent)** | Cross-platform scientific calculator and benchmark with 20 language implementations and an equal 5% source allocation per language. | Released · v0.1.0 |
 
 ## GitHub Statistics
