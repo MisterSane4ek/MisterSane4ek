@@ -64,7 +64,7 @@ def fetch_public_repositories():
             break
     return [
         repo for repo in repositories
-        if not repo.get("private") and not repo.get("fork") and repo.get("name") != USERNAME
+        if not repo.get("private") and not repo.get("fork")
     ]
 
 
@@ -96,7 +96,8 @@ def svg_header(title, width, height):
 
 
 def make_stats_svg(profile, repositories):
-    width, height = 495, 178
+    # Match the language card dimensions so both profile cards align.
+    width, height = 495, 236
     total_stars = sum(int(repo.get("stargazers_count") or 0) for repo in repositories)
     total_forks = sum(int(repo.get("forks_count") or 0) for repo in repositories)
     values = [
@@ -109,10 +110,10 @@ def make_stats_svg(profile, repositories):
     for index, (label, value) in enumerate(values):
         x = 24 + index * 116
         parts.extend([
-            f'<text x="{x}" y="83" fill="#8b949e" font-size="10" font-weight="650" letter-spacing="0.7">{escape(label)}</text>',
-            f'<text x="{x}" y="119" fill="#58a6ff" font-size="29" font-weight="700">{escape(value)}</text>',
+            f'<text x="{x}" y="104" fill="#8b949e" font-size="10" font-weight="650" letter-spacing="0.7">{escape(label)}</text>',
+            f'<text x="{x}" y="145" fill="#58a6ff" font-size="29" font-weight="700">{escape(value)}</text>',
         ])
-    parts.append('<text x="24" y="155" fill="#6e7681" font-size="10">Public repositories · refreshed daily by GitHub Actions</text>')
+    parts.append('<text x="24" y="215" fill="#6e7681" font-size="10">Public repositories · refreshed daily by GitHub Actions</text>')
     parts.append("</svg>")
     return "\n".join(parts)
 
