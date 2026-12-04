@@ -118,7 +118,7 @@ def make_stats_svg(profile, repositories):
 
 
 def make_languages_svg(language_totals):
-    width, height = 495, 220
+    width, height = 495, 236
     total_bytes = sum(language_totals.values())
     top = language_totals.most_common(6)
     parts = svg_header("Most Used Languages", width, height)
@@ -136,7 +136,7 @@ def make_languages_svg(language_totals):
                 f'<rect x="145" y="{y - 7}" width="{bar_width:.2f}" height="9" rx="4.5" fill="{color}"/>',
                 f'<text x="468" y="{y + 4}" text-anchor="end" fill="#8b949e" font-size="11">{percentage:.1f}%</text>',
             ])
-    parts.append('<text x="24" y="205" fill="#6e7681" font-size="10">Based on source bytes in public non-fork repositories</text>')
+    parts.append('<text x="24" y="225" fill="#6e7681" font-size="10">Based on source bytes in public non-fork repositories</text>')
     parts.append("</svg>")
     return "\n".join(parts)
 
