@@ -31,7 +31,7 @@ Currently working on personal projects and experimenting with technologies acros
 | :--- | :--- | :--- |
 | **[Dynamic Island Personal](https://github.com/MisterSane4ek/Dynamic-Island-Personal)** | Extended Dynamic Island for Windows 11, based on the original Windhawk mod by Himanshu. | In development |
 | **[ForgeTools](https://github.com/MisterSane4ek/ForgeTools)** | Free Roblox Studio toolkit featuring a visual UI editor, project inspector, Aegis Anti-Cheat and developer utilities. [Website](https://ft.mivvinet.xyz/) | Released · v1.1.0 |
-| **[HostVector](https://github.com/MisterSane4ek/HostVector)** | Self-hosted Linux server monitoring with a Python core, SSH-based agents, incident history, Telegram notifications and a C# / Avalonia Windows client. Documentation: [RU](https://github.com/MisterSane4ek/HostVector/blob/main/README-RU.md) / [EN](https://github.com/MisterSane4ek/HostVector/blob/main/README-EN.md). | Beta 3 · Update package prepared; release publication in progress |
+| **[HostVector](https://github.com/MisterSane4ek/HostVector)** | Self-hosted Linux server monitoring with a Python core, SSH-based agents, incident history, Telegram notifications and a C# / Avalonia Windows client. Documentation: [RU](https://github.com/MisterSane4ek/HostVector/blob/main/README-RU.md) / [EN](https://github.com/MisterSane4ek/HostVector/blob/main/README-EN.md). | Desktop v1.0.0-beta.3 candidate · Core beta.1 · RU / EN documentation; GitHub release assets and tag pending |
 | **[FivePercent](https://github.com/MisterSane4ek/FivePercent)** | Cross-platform scientific calculator and benchmark with 20 language implementations and an equal 5% source allocation per language. | Released · v0.1.0 |
 
 ## GitHub Statistics
